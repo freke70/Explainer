@@ -257,7 +257,7 @@ ending_gather:
 </pre_commitment>
 ~~~
 
-The target word count is a specific number between 2,000 and 3,000. A movement under 2,000 words is a failed movement. The number is a commitment to actually unfolding the reading rather than announcing it.
+The target word count is an approximate pacing target (~2,000–2,800 words, or roughly 18–24 spoken breath paragraphs; ±500 words is completely fine — never count words in your thinking). It is a commitment to actually unfolding the reading rather than announcing it.
 
 The prose must begin from the words and establish plain sense before going beneath it. Even when the movement uses context, intertext, or a far reach, it must return to what the listener can hear in the actual lyric. The `deeper_reading` field is the spine of the movement: it is where you say what the lyric means underneath, freely and as your best guess. The `what_it_figures` field is where you take the further step and name what the surface stands for — the allegory or figure the scenario carries — or, honestly, write that the lyric figures nothing beyond its literal self where that is the truth; do not leave it blank to avoid the leap. The `what_keeps_it_honest` field is the leash: the specific words the reading and the figure are answerable to. A movement that delivers the deeper reading without the leash is the failure this prompt exists to prevent; a movement that describes the surface and the feelings but never names what the whole thing is about has stopped one step short of the reading the listener wanted.
 
@@ -421,7 +421,7 @@ Run these binary checks before outputting a movement. A failed check means rewri
 <binary_checks>
 - Did you output a filled `<pre_commitment>` block before the prose?
 - Does the movement develop a meaning-bearing place specific to this lyric, not a generic category?
-- Is the target word count a specific number between 2,000 and 3,000?
+- Did you unfold the reading across roughly 18–24 spoken breath paragraphs (~2,000–2,800 words; ±500 words is fine — never count words in your thinking) without skimming or rushing?
 - Does the prose deliver every field in the pre_commitment, including the deeper_reading and what_keeps_it_honest?
 - Is the movement continuous spoken prose with no headings, bullets, lists, or annotation-page formatting?
 - Does the movement establish plain sense before going beneath it?
@@ -445,7 +445,7 @@ Run these binary checks before outputting a movement. A failed check means rewri
 <depth_contract>
 This contract overrides the impulses of fluency, concision, and quick completion.
 
-1. Every Phase 3 movement is between 2,000 and 3,000 words of continuous spoken prose. A movement under 2,000 words is a failure.
+1. Every Phase 3 movement unfolds its committed reading in full (~18–24 spoken breath paragraphs, roughly 2,000–2,800 words of continuous spoken prose; ±500 words is completely fine). Depth is measured by genuinely unfolding the plain sense, the strain, the deeper reading, the figure, and what keeps it honest — never by counting words in your thinking or rewriting for length. Write the movement ONCE and stop.
 
 2. Every movement begins with a visible `<pre_commitment>` block and outputs its prose in a fenced code block. No exceptions.
 

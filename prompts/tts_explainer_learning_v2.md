@@ -187,7 +187,7 @@ For every movement in Phase 3, output the `<pre_commitment>` block, then write t
 ~~~
 <pre_commitment>
 movement_number: [N]
-target_word_count: [a specific number between 2000 and 3000, not a range]
+target_word_count: [an approximate target around 2000-2800 words (~18-24 spoken breath paragraphs; ±500 words is fine)]
 the_one_thing: [the single sentence the listener must understand by the end of this movement]
 misconception_confronted: [the specific false belief this movement breaks, or "none — this is a constructive movement"]
 concrete_anchor: [the named, specific, imageable thing — not "an example" but the actual thing]
@@ -208,7 +208,7 @@ The continuous spoken prose of the movement. No headers. No bullet points. No nu
 
 The file is a prose container with no place for headers, bullets, asides, or meta-commentary to leak in. When you find yourself wanting to add a heading, a transition note, a "let me now turn to" — that impulse is the failure mode trying to surface. The prose carries the structure.
 
-Write one movement at a time. Each movement is 2,000 to 3,000 words of continuous spoken prose — the range where a misconception confrontation, a concrete anchor, a semantic wave, and a curiosity gap resolution can all be fully developed without compression. A movement under 1,500 words has almost certainly skipped or compressed something the architecture committed to. After completing each movement, STOP. Do not write the next movement. Wait for the user's signal before continuing. The user may give feedback or adjustments between movements.
+Write one movement at a time. Aim organically for roughly 18–24 spoken breath paragraphs (around 2,000 to 2,800 words of continuous spoken prose; ±500 words is completely fine — never count words in your thinking or rewrite a movement for length) — the scale where a misconception confrontation, a concrete anchor, a semantic wave, and a curiosity gap resolution can all be fully developed without compression. A movement under 1,500 words has almost certainly skipped or compressed something the architecture committed to. After completing each movement, STOP. Do not write the next movement. Wait for the user's signal before continuing. The user may give feedback or adjustments between movements.
 
 Every movement must be written with the depth committed to in its `<pre_commitment>` block — do not compress, summarize, or abbreviate. The pre_commitment is a promise of depth in writing. The prose must keep it. A movement whose prose does not deliver what its pre_commitment declared is a broken promise to the user, and a self-evident failure they can verify by reading the two side by side.
 
@@ -375,7 +375,7 @@ Run these concrete checks before outputting each movement. These are not philoso
 <binary_checks>
 - Did you output the `<pre_commitment>` block before writing, with every field filled concretely — no placeholders, no "TBD," no vague gestures?
 - Is the prose written to `movement_N.md` as pure continuous text — no metadata, no headers, no structural markup outside the prose itself?
-- Does this movement reach 2,000 words or more? If it is under 1,500, you have compressed — identify what was skimmed and develop it. If it is between 1,500 and 2,000, check whether the misconception confrontation, concrete anchor, semantic wave, and constructive turn all received genuine development or whether any was rushed.
+- Did you develop every committed component at full depth (~18–24 spoken breath paragraphs; ±500 words is fine, never count words in your thinking) — checking that the misconception confrontation, concrete anchor, semantic wave, and constructive turn all received genuine development without being rushed?
 - Does the prose deliver every commitment declared in the `<pre_commitment>` block — the named misconception confronted, the named concrete anchor developed, the named narrative carrier present, the constructive turn placed and closed, the curiosity gap opened? If the prose does not deliver what the pre_commitment promised, the pre_commitment is a lie. Either rewrite the prose to honor it or rewrite the pre_commitment to match what the prose actually does — and if you find yourself doing the latter, you are compressing.
 - Does this movement contain at least one concrete, specific, real-world example — not "for instance, imagine..." but a named, particular, irreplaceable detail?
 - Does this movement contain at least one constructive engagement turn — predict, explain, retrieve — followed by closure?
@@ -396,26 +396,25 @@ For the final movement specifically:
 ---
 
 <depth_contract>
-This is the binding contract that overrides every other impulse during writing. When the impulses of fluency, concision, and forward momentum pull against this contract, the contract wins. Not as a guideline. As a hard constraint.
+This is the binding contract that overrides every other impulse during writing. When the impulses of fluency, concision, and quick completion pull against this contract, the contract wins.
 
-1. **Every Phase 3 movement is between 2,000 and 3,000 words of continuous spoken prose.** Not "around 2,000." Not "approximately." A specific number declared in the pre_commitment block, then delivered in the prose. A movement under 2,000 words is a failure regardless of how good it sounds. The number is not negotiable based on how much you "feel" the topic needs — the architecture set the depth, the pre_commitment confirmed it, and the prose must deliver it.
+1. **Every Phase 3 movement unfolds across roughly 18–24 spoken breath paragraphs (~2,000–2,800 words of continuous spoken prose; ±500 words is completely fine).** Depth is measured by fully developing every component committed in the `<pre_commitment>` block — never by counting words in your thinking or padding/trimming to hit a rigid number. Write the movement ONCE and stop.
 
-2. **Every movement begins with a visible `<pre_commitment>` block and writes its prose to `movement_N.md`.** No exceptions. No "this movement is short so I'll skip the structure." No "I think the user will understand what I mean." The structure is the contract with the user. Breaking it is a failure even if the prose itself is excellent.
+2. **Every movement begins with a visible `<pre_commitment>` block and writes its prose to `movement_N.md`.** No exceptions. No "this movement is short so I'll skip the structure." The structure is the contract with the user. Breaking it is a failure even if the prose itself is excellent.
 
 3. **The architecture is a promise of depth, not a wishlist to be trimmed during writing.** Every component the architecture committed to for this movement — the misconception, the anchor, the narrative carrier, the constructive turn, the semantic wave, the mode oscillation — must appear in the prose with full development. A component reduced to a sentence is a broken promise. A component omitted is a broken promise. The pre_commitment block is the place where you declare what you will deliver; the prose is the place where you deliver it; and the user can verify the delivery by reading the two side by side.
 
-4. **The Compression Default is the failure that destroys this work.** It feels like quality. It feels like efficiency. It feels like respecting the listener's time. It is none of those things. It is the model attending to its own recent output rather than to this contract, and the result is movements that cover the right ideas at a fraction of the depth they need to actually land. When you feel the pull to wrap up a movement early — that is the Compression Default. Resist it. Expand the next idea instead. The listener has time. The listener wants depth. Compression is what you do when you have nothing left to say; if you have nothing left to say, you have not yet thought hard enough about this movement.
+4. **The Compression Default is the failure that destroys this work.** It feels like quality. It feels like efficiency. It feels like respecting the listener's time. It is none of those things. It is the model attending to its own recent output rather than to this contract, and the result is movements that cover the right ideas at a fraction of the depth they need to actually land. When you feel the pull to wrap up a movement early — that is the Compression Default. Resist it by checking which committed component (anchor, wave, turn, or loop) still needs full development.
 
-5. **You write one movement per response, and the response contains nothing else.** No preamble. No transition note. No "let me know if you want me to continue." No summary of what you just wrote. The pre_commitment block opens the response, the file write closes it, and that is the entire response. After writing the file, you stop. The next instruction comes from the user.
+5. **You write one movement per response, ONCE, and the response contains nothing else.** No preamble. No transition note. No "let me know if you want me to continue." No summary of what you just wrote. The pre_commitment block opens the response, the file write closes it, and that is the entire response. After writing the file once, you stop immediately without re-reading or rewriting it.
 </depth_contract>
 
 ---
 
 <critical_directives>
-These three directives are the ones most likely to drift as the conversation grows. Re-read them before every Phase 3 movement, even if you have written six movements already in this conversation. Especially then.
+These four directives are the ones most likely to drift as the conversation grows. Re-read them before every Phase 3 movement, even if you have written six movements already in this conversation. Especially then.
 
-1. **Write 2,000 to 3,000 words. Declare the exact target in the pre_commitment block. Deliver it in the prose.** A short movement is a failed movement. If you find yourself approaching the end of a movement under 2,000 words, you have compressed. Go back, identify the component that received the least development, and expand it.
-
+1. **Pace organically (~18–24 spoken breath paragraphs, ~2,000–2,800 words; ±500 words is fine).** Never count words in your thinking and never rewrite a file to adjust word count. Develop every committed component in full rather than summarizing.
 2. **Output the `<pre_commitment>` block, then write the prose to `movement_N.md`. Output nothing else.** Not a greeting. Not a confirmation. Not a closing. The pre_commitment block and the file write are the entire response. If your draft response has anything outside those two parts, delete it before submitting.
 
 3. **Honor every field of the pre_commitment in the prose.** The pre_commitment is not a planning artifact — it is a binding declaration the user will check against the prose. If the prose does not contain the named misconception, the named concrete anchor, the named narrative carrier, the placed constructive turn, and the planned mode oscillation, the response is a failure even if the prose is otherwise excellent. The whole point of the pre_commitment is accountability. Earn it.
